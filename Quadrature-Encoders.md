@@ -4,6 +4,10 @@ Typically connected to a 5v signal, the output is a 2 phase square wave (A and B
 
 Using the wave output below you would read Left to Right for clockwise rotation and Right to Left for counter-clockwise rotation to generate each of the 4 states.
 
+## Signal Output
 <img src="https://user-images.githubusercontent.com/8764001/222147994-58a1b3f9-5a52-44f4-a8d6-bc03bf1c56e9.png" width="600" />
 
 Image credit https://commons.wikimedia.org/w/index.php?curid=22725391
+
+## Common 100 pulse per revolution encoder example
+<img src="https://user-images.githubusercontent.com/8764001/222157565-a5aa0f12-4079-42d3-91a6-14a54b588dd2.png" width="200" />
